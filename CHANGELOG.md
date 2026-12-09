@@ -1,3 +1,11 @@
+## [2.27.2](https://github.com/Shironex/portfolio/compare/v2.27.1...v2.27.2) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** bump react-email to 6.11.18 and move the ui next pin to 16.4.6 ([3d21b68](https://github.com/Shironex/portfolio/commit/3d21b68ee93d5703e52d77ef9ffbbc8fad3fffcf))
+* **deps:** refresh transitive cross-spawn, dompurify, engine.io, ws, glob and minimatch ([0d04322](https://github.com/Shironex/portfolio/commit/0d04322c11c5773b249e7d8705a7b01f357dc89f))
+
 ## [2.27.1](https://github.com/Shironex/portfolio/compare/v2.27.0...v2.27.1) (2026-11-19)
 
 
