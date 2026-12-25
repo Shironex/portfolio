@@ -49,13 +49,13 @@ RUN addgroup --system --gid 1001 nodejs
 RUN adduser --system --uid 1001 nextjs
 
 # Copy build artifacts
+# standalone already holds the traced runtime node_modules; copying the full tree would ship dev tools too
 WORKDIR /home/app
 
 COPY --chown=nextjs:nodejs --from=builder /app/.next/standalone ./standalone
 COPY --chown=nextjs:nodejs --from=builder /app/public ./standalone/public
 COPY --chown=nextjs:nodejs --from=builder /app/.next/static ./standalone/.next/static
 COPY --chown=nextjs:nodejs --from=builder /app/package.json ./standalone/package.json
-COPY --chown=nextjs:nodejs --from=builder /app/node_modules ./standalone/node_modules
 
 WORKDIR /home/app/standalone
 
