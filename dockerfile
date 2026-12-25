@@ -1,5 +1,5 @@
 # Keep the Node version in step with .nvmrc and the pnpm version with packageManager in package.json.
-FROM node:26.13.1-alpine AS base
+FROM node:26.15.1-alpine AS base
 
 ### Dependencies ###
 FROM base AS deps
