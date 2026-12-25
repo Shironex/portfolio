@@ -1,3 +1,11 @@
+## [2.27.3](https://github.com/Shironex/portfolio/compare/v2.27.2...v2.27.3) (2026-12-25)
+
+
+### Bug Fixes
+
+* **docker:** bump node to 26.15.1 for the v8, zlib and busybox cves ([32ec511](https://github.com/Shironex/portfolio/commit/32ec511aa48a1da11ebf3c8dbfc2c76ad63dcdb0))
+* **docker:** stop shipping dev dependencies in the runner image ([85f7f9b](https://github.com/Shironex/portfolio/commit/85f7f9b37479b8d2c276bc9c68a959abc26aea37))
+
 ## [2.27.2](https://github.com/Shironex/portfolio/compare/v2.27.1...v2.27.2) (2026-12-09)
 
 
